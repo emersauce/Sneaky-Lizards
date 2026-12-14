@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ORTILLIAN — Renewable Survival Strategy | Sneaky Lizards</title>
+  <title>ORTILLIANS — Renewable Survival Strategy | Sneaky Lizards</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -144,172 +144,106 @@
 
     <!-- Hero Foreground Content -->
     <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-      <div class="max-w-3xl">
-        <!-- Genre Pill -->
-        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full glass-panel border border-amber-500/30 mb-7">
-          <span class="w-2 h-2 rounded-full bg-amber-400"></span>
-          <span data-sanity="heroBadge" class="font-mono text-xs tracking-wider text-amber-300 uppercase">
-            Renewable Survival Strategy • By Sneaky Lizards
-          </span>
-        </div>
-
-        <!-- Custom Geometric SVG Title Logo: ORTILLIANS -->
-        <div class="mb-6">
-          <h1 data-sanity="gameTitle" class="sr-only">ORTILLIANS</h1>
-          <svg class="w-full max-w-2xl h-auto drop-shadow-[0_6px_28px_rgba(245,158,11,0.2)]" viewBox="0 0 700 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ORTILLIANS Official Game Logo">
-            <defs>
-              <linearGradient id="ortilliansGold" x1="0" y1="10" x2="700" y2="95" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#FFFBEB" />
-                <stop offset="50%" stop-color="#FBBF24" />
-                <stop offset="100%" stop-color="#F59E0B" />
-              </linearGradient>
-              <linearGradient id="ortilliansCyan" x1="0" y1="90" x2="700" y2="125" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#38BDF8" />
-                <stop offset="100%" stop-color="#10B981" />
-              </linearGradient>
-            </defs>
-
-            <!-- Left Geometric Orbital & Turbine Crest -->
-            <g transform="translate(8, 14)">
-              <circle cx="48" cy="48" r="38" stroke="url(#ortilliansCyan)" stroke-width="2" stroke-dasharray="14 6" />
-              <circle cx="48" cy="48" r="14" fill="url(#ortilliansGold)" />
-              <path d="M48 8L43 28H53L48 8Z" fill="#FFFBEB" />
-              <path d="M82.6 68L67.8 53.7L62.8 62.3L82.6 68Z" fill="#38BDF8" />
-              <path d="M13.4 68L33.2 62.3L28.2 53.7L13.4 68Z" fill="#38BDF8" />
-            </g>
-
-            <!-- Title Wordmark -->
-            <text x="118" y="80" fill="url(#ortilliansGold)" font-family="Inter, sans-serif" font-weight="800" font-size="68" letter-spacing="0.09em">
-              ORTILLIANS
-            </text>
-
-            <!-- Clean Accent Underline -->
-            <line x1="120" y1="102" x2="410" y2="102" stroke="url(#ortilliansCyan)" stroke-width="2.5" stroke-linecap="round" />
-            <circle cx="424" cy="102" r="3" fill="#FBBF24" />
-            <line x1="438" y1="102" x2="682" y2="102" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="round" />
-          </svg>
-        </div>
-
-        <!-- Concise Tagline -->
-        <p data-sanity="heroTagline" class="text-lg sm:text-xl text-gray-200 font-normal leading-relaxed max-w-2xl mb-9">
-          Harness solar and wind energy to survive, build resilient power grids, and advance a fledgling civilization across uncharted territories.
-        </p>
-
-        <!-- Primary & Secondary CTAs -->
-        <div class="flex flex-wrap items-center gap-4">
-          <a data-sanity="steamUrl" href="https://store.steampowered.com" target="_blank" rel="noopener noreferrer"
-             class="inline-flex items-center gap-3 px-7 py-4 rounded-2xl text-base font-bold bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 glow-amber transition-all transform hover:-translate-y-0.5 active:translate-y-0">
-            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0z"/>
-            </svg>
-            <span>Wishlist on Steam</span>
-          </a>
-
-          <button id="openTrailerBtn" type="button"
-                  class="inline-flex items-center gap-3 px-6 py-4 rounded-2xl text-base font-semibold glass-panel hover:bg-white/10 text-white border border-white/15 hover:border-sky-400/50 transition-all">
-            <span class="w-8 h-8 rounded-full bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-sky-300">
-              <svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-7">
+          <!-- Genre Pill -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full glass-panel border border-amber-500/30 mb-7">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span data-sanity="heroBadge" class="font-mono text-xs tracking-wider text-amber-300 uppercase">
+              Renewable Survival Strategy • By Sneaky Lizards
             </span>
-            <span>Watch Trailer</span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
+          </div>
 
-  <!-- ===================================================================== -->
-  <!-- THREE CONCISE FEATURE PILLARS                                         -->
-  <!-- ===================================================================== -->
-  <section class="py-20 sm:py-24 border-t border-white/10 relative">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-2xl mb-12">
-        <div class="font-mono text-xs tracking-widest text-amber-400 uppercase mb-2">
-          // Core Gameplay
-        </div>
-        <h2 data-sanity="pillarsHeading" class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-          Built on Clean Power &amp; Strategy
-        </h2>
-      </div>
+          <!-- Custom Geometric SVG Title Logo: ORTILLIANS -->
+          <div class="mb-6">
+            <h1 data-sanity="gameTitle" class="sr-only">ORTILLIANS</h1>
+            <svg class="w-full max-w-2xl h-auto drop-shadow-[0_6px_28px_rgba(245,158,11,0.2)]" viewBox="0 0 700 130" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ORTILLIANS Official Game Logo">
+              <defs>
+                <linearGradient id="ortilliansGold" x1="0" y1="10" x2="700" y2="95" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#FFFBEB" />
+                  <stop offset="50%" stop-color="#FBBF24" />
+                  <stop offset="100%" stop-color="#F59E0B" />
+                </linearGradient>
+                <linearGradient id="ortilliansCyan" x1="0" y1="90" x2="700" y2="125" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38BDF8" />
+                  <stop offset="100%" stop-color="#10B981" />
+                </linearGradient>
+              </defs>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
-        <!-- Pillar 1: Harvest Clean Energy -->
-        <div class="glass-panel rounded-3xl p-7 border border-white/10 hover:border-amber-400/40 transition-all">
-          <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 mb-6">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              <!-- Left Geometric Orbital & Turbine Crest -->
+              <g transform="translate(8, 14)">
+                <circle cx="48" cy="48" r="38" stroke="url(#ortilliansCyan)" stroke-width="2" stroke-dasharray="14 6" />
+                <circle cx="48" cy="48" r="14" fill="url(#ortilliansGold)" />
+                <path d="M48 8L43 28H53L48 8Z" fill="#FFFBEB" />
+                <path d="M82.6 68L67.8 53.7L62.8 62.3L82.6 68Z" fill="#38BDF8" />
+                <path d="M13.4 68L33.2 62.3L28.2 53.7L13.4 68Z" fill="#38BDF8" />
+              </g>
+
+              <!-- Title Wordmark -->
+              <text x="118" y="80" fill="url(#ortilliansGold)" font-family="Inter, sans-serif" font-weight="800" font-size="68" letter-spacing="0.09em">
+                ORTILLIANS
+              </text>
+
+              <!-- Clean Accent Underline -->
+              <line x1="120" y1="102" x2="410" y2="102" stroke="url(#ortilliansCyan)" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="424" cy="102" r="3" fill="#FBBF24" />
+              <line x1="438" y1="102" x2="682" y2="102" stroke="#F59E0B" stroke-width="1.5" stroke-opacity="0.55" stroke-linecap="round" />
             </svg>
           </div>
-          <h3 data-sanity="pillar1Title" class="text-xl font-bold text-white mb-3">Harvest Clean Energy</h3>
-          <p data-sanity="pillar1Desc" class="text-gray-400 text-sm leading-relaxed">
-            Capture sunlight and shifting wind currents with heliostat arrays, ridge turbines, and battery banks to keep your outpost powered through the night.
+
+          <!-- Concise Tagline -->
+          <p data-sanity="heroTagline" class="text-lg sm:text-xl text-gray-200 font-normal leading-relaxed max-w-2xl mb-9">
+            Harness solar and wind energy to survive, build resilient power grids, and advance a fledgling civilization across uncharted territories.
           </p>
-        </div>
 
-        <!-- Pillar 2: Advance Your Settlement -->
-        <div class="glass-panel rounded-3xl p-7 border border-white/10 hover:border-sky-400/40 transition-all">
-          <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-6">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4M9 9v.01M9 12v.01M9 15v.01M9 18v.01"/>
-            </svg>
-          </div>
-          <h3 data-sanity="pillar2Title" class="text-xl font-bold text-white mb-3">Advance Your Settlement</h3>
-          <p data-sanity="pillar2Desc" class="text-gray-400 text-sm leading-relaxed">
-            Grow a fragile landing camp into a self-sustaining civilization. Unlock clean metallurgy, biodomes, and automated systems as your energy grid expands.
-          </p>
-        </div>
-
-        <!-- Pillar 3: Chart New Territories -->
-        <div class="glass-panel rounded-3xl p-7 border border-white/10 hover:border-emerald-400/40 transition-all">
-          <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400 mb-6">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/>
-              <line x1="8" y1="2" x2="8" y2="18"/>
-              <line x1="16" y1="6" x2="16" y2="22"/>
-            </svg>
-          </div>
-          <h3 data-sanity="pillar3Title" class="text-xl font-bold text-white mb-3">Chart New Territories</h3>
-          <p data-sanity="pillar3Desc" class="text-gray-400 text-sm leading-relaxed">
-            Once your grid stabilizes, launch expeditions to new maps—adapting your infrastructure to unfamiliar climates, terrain, and resource challenges.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================================================================== -->
-  <!-- FOCUSED ABOUT SECTION                                                 -->
-  <!-- ===================================================================== -->
-  <section id="about" class="py-20 sm:py-24 border-t border-white/10 relative">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="glass-panel rounded-3xl p-8 sm:p-12 border border-white/10 bg-gradient-to-br from-cardSurface/90 to-obsidian/90">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div class="lg:col-span-8">
-            <div class="inline-flex items-center gap-2 font-mono text-xs text-emerald-400 uppercase tracking-wider mb-3">
-              <span>About Sneaky Lizards &amp; Ortillians</span>
-            </div>
-            <h2 data-sanity="aboutHeading" class="text-2xl sm:text-3xl font-bold text-white mb-4">
-              Survival Strategy Driven by Ingenuity
-            </h2>
-            <p data-sanity="aboutBody" class="text-gray-300 leading-relaxed mb-4">
-              <strong class="text-white">Ortillians</strong> is crafted by <strong class="text-white">Sneaky Lizards</strong>, an independent game studio focused on thoughtful, systems-driven strategy experiences. Instead of strip-mining worlds with fossil fuels, your survival relies on reading the environment, balancing renewable generation with storage, and guiding your people forward across new horizons.
-            </p>
-            <p class="text-gray-400 text-sm leading-relaxed">
-              Follow our development journey on YouTube or add Ortillians to your Steam wishlist to stay updated on upcoming playtests and release news.
-            </p>
-          </div>
-
-          <div class="lg:col-span-4 flex flex-col gap-3">
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-wrap items-center gap-4">
             <a data-sanity="steamUrl" href="https://store.steampowered.com" target="_blank" rel="noopener noreferrer"
-               class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl font-bold bg-sky-500 hover:bg-sky-400 text-slate-950 transition-all shadow-lg shadow-sky-500/20">
-              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0z"/></svg>
+               class="inline-flex items-center gap-3 px-7 py-4 rounded-2xl text-base font-bold bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-slate-950 glow-amber transition-all transform hover:-translate-y-0.5 active:translate-y-0">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0z"/>
+              </svg>
               <span>Wishlist on Steam</span>
             </a>
 
-            <a data-sanity="youtubeUrl" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"
-               class="w-full inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl font-semibold bg-white/5 hover:bg-red-500/15 text-white border border-white/10 hover:border-red-500/30 transition-all">
-              <svg class="w-5 h-5 fill-current text-red-500" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-              <span>Watch on YouTube</span>
-            </a>
+            <button id="openTrailerBtn" type="button"
+                    class="inline-flex items-center gap-3 px-6 py-4 rounded-2xl text-base font-semibold glass-panel hover:bg-white/10 text-white border border-white/15 hover:border-sky-400/50 transition-all">
+              <span class="w-8 h-8 rounded-full bg-sky-500/20 border border-sky-400/40 flex items-center justify-center text-sky-300">
+                <svg class="w-4 h-4 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </span>
+              <span>Watch Trailer</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Framed Hero Spotlight Card: guy.jpg -->
+        <div class="lg:col-span-5">
+          <div class="glass-panel rounded-3xl p-3 sm:p-4 border border-white/15 shadow-2xl relative">
+            <div class="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-slate-950 border border-white/10">
+              <img
+                data-sanity="heroImage"
+                src="./guy.jpg"
+                alt="Street-style portrait featured in the Ortillians hero showcase"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x1000/141C2B/FBBF24?text=ORTILLIANS+HERO';"
+                class="w-full h-full object-cover object-top"
+              />
+              <!-- Dark Contrast Gradient Overlay for Legibility -->
+              <div class="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/25 to-transparent pointer-events-none"></div>
+
+              <div class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-obsidian/80 backdrop-blur-md border border-amber-400/30 font-mono text-[10px] tracking-wider text-amber-300 uppercase">
+                Hero Spotlight
+              </div>
+
+              <div class="absolute bottom-4 inset-x-4 flex items-end justify-between gap-3">
+                <div>
+                  <div class="font-mono text-[11px] text-sky-300 uppercase tracking-wider">Sneaky Lizards</div>
+                  <div class="text-sm font-semibold text-white">Field Dispatch // Frontier Edition</div>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg bg-white/10 backdrop-blur-md border border-white/15 font-mono text-[10px] text-gray-200 uppercase">
+                  guy.jpg
+                </span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
